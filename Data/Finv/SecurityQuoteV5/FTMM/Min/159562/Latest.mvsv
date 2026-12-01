@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6266
+# Count : 6268
 # Symbol : SZ.159562
 # SecuCode : 159562
 # USC : 159562
@@ -6281,3 +6281,5 @@
 1796021880|20261130|145800|1.727|||1.727|0|0|0.014|0.82|1.727
 1796021940|20261130|145900|1.727|||1.727|0|0|0.014|0.82|1.727
 1796022000|20261130|150000|1.727|||1.729|381100|658921.9|0.016|0.93|1.727
+1796088600|20261201|093000||||1.688|536600|905780.8|-0.041|-2.37|
+1796088660|20261201|093100|1.688|||1.68|2076000|3493685.9|-0.049|-2.83|1.688
