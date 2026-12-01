@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6266
+# Count : 6268
 # Symbol : SZ.000985
 # SecuCode : 000985
 # USC : 000985
@@ -6281,3 +6281,5 @@
 1796021880|20261130|145800|14.02|||14.02|0|0|0.25|1.82|14.02
 1796021940|20261130|145900|14.02|||14.02|0|0|0.25|1.82|14.02
 1796022000|20261130|150000|14.02|||14.06|28400|399304|0.29|2.11|14.02
+1796088600|20261201|093000||||14.03|22800|319884|-0.03|-0.21|
+1796088660|20261201|093100|14.03|||13.97|105300|1470246|-0.09|-0.64|14.03
