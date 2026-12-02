@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9570
+# Count : 9572
 # Symbol : US.TOUR
 # SecuCode : TOUR
 # USC : TOUR
@@ -9585,3 +9585,5 @@
 1796158680|20261202|045800|3.765|||3.765|0|0|0.015|0.40|3.765
 1796158740|20261202|045900|3.765|||3.76|198|744.48|0.01|0.27|3.765
 1796158800|20261202|050000|3.76|||3.76|543|2042.47|0.01|0.27|3.76
+1796221860|20261202|223100||||3.76|11|40.81|0|0.00|
+1796221920|20261202|223200|3.76|||3.76|0|0|0|0.00|3.76
