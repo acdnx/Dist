@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 7209
+# Count : 7211
 # Symbol : SZ.302132
 # SecuCode : 302132
 # USC : 302132
@@ -7224,3 +7224,5 @@
 1796110080|20261201|152800|59.84|||59.84|1500|89760|0|0.00|59.84
 1796110140|20261201|152900|59.84|||59.84|0|0|0|0.00|59.84
 1796110200|20261201|153000|59.84|||59.84|0|0|0|0.00|59.84
+1796175000|20261202|093000||||59.58|35800|2132964|-0.26|-0.43|
+1796175060|20261202|093100|59.58|||59.7|122100|7298678.1|-0.14|-0.23|59.58
