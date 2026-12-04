@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9960
+# Count : 9961
 # Symbol : US.BIDU
 # SecuCode : BIDU
 # USC : BIDU
@@ -9975,3 +9975,4 @@
 1796331480|20261204|045800|65.575|||65.575|11499|753980.113|-0.485|-0.73|65.575
 1796331540|20261204|045900|65.575|||65.55|22768|1493091.026|-0.51|-0.77|65.575
 1796331600|20261204|050000|65.55|||65.54|455904|29879769.861|-0.52|-0.79|65.55
+1796394660|20261204|223100||||63.98|48339|3087426.288|-1.56|-2.38|
