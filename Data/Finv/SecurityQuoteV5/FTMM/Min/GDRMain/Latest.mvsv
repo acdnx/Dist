@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 29338
+# Count : 29341
 # Symbol : HK.GDRMAIN
 # SecuCode : GDRMain
 # USC : GDRMain
@@ -29353,3 +29353,6 @@
 1796410500|20261205|025500|783.6|||783.6|0|0|0|0.00|783.6
 1796410560|20261205|025600|783.6|||783.6|0|0|0|0.00|783.6
 1796410620|20261205|025700|783.6|||783.6|0|0|0|0.00|783.6
+1796410680|20261205|025800|783.6|||783.6|0|0|0|0.00|783.6
+1796410740|20261205|025900|783.6|||783.6|0|0|0|0.00|783.6
+1796410800|20261205|030000|783.6|||783.6|0|0|0|0.00|783.6
