@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9960
+# Count : 9962
 # Symbol : US.CQQQ
 # SecuCode : CQQQ
 # USC : CQQQ
@@ -9975,3 +9975,5 @@
 1796331480|20261204|045800|37.58|||37.585|3627|136301.445|-0.465|-1.22|37.58
 1796331540|20261204|045900|37.585|||37.595|6070|228191.276|-0.455|-1.20|37.585
 1796331600|20261204|050000|37.595|||37.6|15474|581709.445|-0.45|-1.18|37.595
+1796394660|20261204|223100||||36.925|12506|461753.103|-0.675|-1.80|
+1796394720|20261204|223200|36.925|||36.925|78|2882.499|-0.675|-1.80|36.925
