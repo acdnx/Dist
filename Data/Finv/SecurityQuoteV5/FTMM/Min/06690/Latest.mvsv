@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 8606
+# Count : 8608
 # Symbol : HK.06690
 # SecuCode : 06690
 # USC : 06690
@@ -8621,3 +8621,5 @@
 1796630280|20261207|155800|21.64|||21.64|25000|540772|-0.18|-0.82|21.64
 1796630340|20261207|155900|21.64|||21.64|26200|566584|-0.18|-0.82|21.64
 1796630400|20261207|160000|21.64|||21.66|1163600|25202680|-0.16|-0.73|21.64
+1796693400|20261208|093000||||21.8|42400|924320|0.14|0.65|
+1796693460|20261208|093100|21.8|||21.86|242000|5277236|0.2|0.92|21.8
