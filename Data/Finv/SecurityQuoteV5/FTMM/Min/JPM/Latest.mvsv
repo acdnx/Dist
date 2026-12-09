@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9960
+# Count : 9961
 # Symbol : US.JPM
 # SecuCode : JPM
 # USC : JPM
@@ -9975,3 +9975,4 @@
 1796763480|20261209|045800|311.415|||311.42|48746|15183096.911|-3.36|-1.07|311.415
 1796763540|20261209|045900|311.42|||311.52|83489|26005186.527|-3.26|-1.04|311.42
 1796763600|20261209|050000|311.52|||311.53|1369898|426755199.105|-3.25|-1.03|311.52
+1796826660|20261209|223100||||311.81|130878|40707500.302|0.28|0.09|
