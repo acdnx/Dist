@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9960
+# Count : 9961
 # Symbol : US.ABNB
 # SecuCode : ABNB
 # USC : ABNB
@@ -9975,3 +9975,4 @@
 1796763480|20261209|045800|185.81|||185.95|40542|7536110.935|1.77|0.96|185.81
 1796763540|20261209|045900|185.95|||185.955|43469|8081881.127|1.775|0.96|185.95
 1796763600|20261209|050000|185.955|||185.76|641923|119249765.199|1.58|0.86|185.955
+1796826660|20261209|223100||||186.51|107583|20147410.817|0.75|0.40|
