@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6266
+# Count : 6268
 # Symbol : SZ.000858
 # SecuCode : 000858
 # USC : 000858
@@ -6281,3 +6281,5 @@
 1796713080|20261208|145800|76.61|||76.6|9200|704655|-0.24|-0.31|76.61
 1796713140|20261208|145900|76.6|||76.6|0|0|-0.24|-0.31|76.6
 1796713200|20261208|150000|76.6|||76.59|273100|20916729|-0.25|-0.33|76.6
+1796779800|20261209|093000||||76.57|155700|11921949|-0.02|-0.03|
+1796779860|20261209|093100|76.57|||76.79|838042|64341607.58|0.2|0.26|76.57
