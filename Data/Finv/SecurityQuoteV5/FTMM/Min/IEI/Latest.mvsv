@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9960
+# Count : 9962
 # Symbol : US.IEI
 # SecuCode : IEI
 # USC : IEI
@@ -9975,3 +9975,5 @@
 1796763480|20261209|045800|114.36|||114.37|2396|274016.067|-0.1|-0.09|114.36
 1796763540|20261209|045900|114.37|||114.36|6439|736366.165|-0.11|-0.10|114.37
 1796763600|20261209|050000|114.36|||114.36|38793|4436290.453|-0.11|-0.10|114.36
+1796826660|20261209|223100||||114.585|20477|2346897.703|0.225|0.20|
+1796826720|20261209|223200|114.585|||114.56|1737|199010.132|0.2|0.17|114.585
