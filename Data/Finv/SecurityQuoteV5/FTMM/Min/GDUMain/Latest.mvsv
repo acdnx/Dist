@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 29338
+# Count : 29341
 # Symbol : HK.GDUMAIN
 # SecuCode : GDUMain
 # USC : GDUMain
@@ -29353,3 +29353,6 @@
 1796842500|20261210|025500|123.38|||123.38|0|0|0.46|0.37|123.38
 1796842560|20261210|025600|123.38|||123.38|0|0|0.46|0.37|123.38
 1796842620|20261210|025700|123.38|||123.38|0|0|0.46|0.37|123.38
+1796842680|20261210|025800|123.38|||123.38|0|0|0.46|0.37|123.38
+1796842740|20261210|025900|123.38|||123.38|0|0|0.46|0.37|123.38
+1796842800|20261210|030000|123.38|||123.38|0|0|0.46|0.37|123.38
