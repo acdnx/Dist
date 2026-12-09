@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6942
+# Count : 6944
 # Symbol : SZ.300750
 # SecuCode : 300750
 # USC : 300750
@@ -6957,3 +6957,5 @@
 1796714880|20261208|152800|201.25|||201.25|1600|322000|0|0.00|201.25
 1796714940|20261208|152900|201.25|||201.25|1000|201250|0|0.00|201.25
 1796715000|20261208|153000|201.25|||201.25|7100|1428875|0|0.00|201.25
+1796779800|20261209|093000||||199|937000|186463000|-2.25|-1.12|
+1796779860|20261209|093100|199|||198.76|1717560|340858620.03|-2.49|-1.24|199
