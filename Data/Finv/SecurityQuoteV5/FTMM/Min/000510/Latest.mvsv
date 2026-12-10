@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6507
+# Count : 6509
 # Symbol : SZ.000510
 # SecuCode : 000510
 # USC : 000510
@@ -6522,3 +6522,5 @@
 1796799480|20261209|145800|8.44|||8.45|2600|21970|-0.26|-2.99|8.44
 1796799540|20261209|145900|8.45|||8.45|0|0|-0.26|-2.99|8.45
 1796799600|20261209|150000|8.45|||8.42|320000|2694400|-0.29|-3.33|8.45
+1796866200|20261210|093000||||8.57|176900|1516033|0.15|1.78|
+1796866260|20261210|093100|8.57|||8.57|1595100|13728678.18|0.15|1.78|8.57
