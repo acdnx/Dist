@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9570
+# Count : 9572
 # Symbol : US.JOYY
 # SecuCode : JOYY
 # USC : JOYY
@@ -9585,3 +9585,5 @@
 1796936280|20261211|045800|81.85|||81.78|9034|739002.487|0.05|0.06|81.85
 1796936340|20261211|045900|81.78|||81.85|14750|1207736.171|0.12|0.15|81.78
 1796936400|20261211|050000|81.85|||81.88|36107|2955828.355|0.15|0.18|81.85
+1796999460|20261211|223100||||82|23926|1962076.954|0.12|0.15|
+1796999520|20261211|223200|82|||82.75|1281|105641.44|0.87|1.06|82
