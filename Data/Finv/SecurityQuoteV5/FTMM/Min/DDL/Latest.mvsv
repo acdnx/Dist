@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9570
+# Count : 9572
 # Symbol : US.DDL
 # SecuCode : DDL
 # USC : DDL
@@ -9585,3 +9585,5 @@
 1796936280|20261211|045800|1.68|||1.6805|116|195.01|0.0305|1.85|1.68
 1796936340|20261211|045900|1.6805|||1.685|1919|3233.51|0.035|2.12|1.6805
 1796936400|20261211|050000|1.685|||1.68|9508|16002.415|0.03|1.82|1.685
+1796999460|20261211|223100||||1.695|293|496.421|0.015|0.89|
+1796999520|20261211|223200|1.695|||1.71|797|1363.16|0.03|1.79|1.695
