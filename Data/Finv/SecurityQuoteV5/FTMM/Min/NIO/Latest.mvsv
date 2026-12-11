@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9570
+# Count : 9571
 # Symbol : US.NIO
 # SecuCode : NIO
 # USC : NIO
@@ -9585,3 +9585,4 @@
 1796936280|20261211|045800|2.505|||2.505|802387|2007688.198|0.195|8.44|2.505
 1796936340|20261211|045900|2.505|||2.5|510588|1277428.342|0.19|8.23|2.505
 1796936400|20261211|050000|2.5|||2.48|5170883|12837078.014|0.17|7.36|2.5
+1796999460|20261211|223100||||2.61|1642705|4285551.052|0.13|5.24|
