@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9570
+# Count : 9571
 # Symbol : US.PDD
 # SecuCode : PDD
 # USC : PDD
@@ -9585,3 +9585,4 @@
 1796936280|20261211|045800|87.5|||87.51|75028|6564656.306|-1.61|-1.81|87.5
 1796936340|20261211|045900|87.51|||87.485|83026|7265059.84|-1.635|-1.83|87.51
 1796936400|20261211|050000|87.485|||87.46|1599193|139859252.555|-1.66|-1.86|87.485
+1796999460|20261211|223100||||89.255|60582|5413130.286|1.795|2.05|
