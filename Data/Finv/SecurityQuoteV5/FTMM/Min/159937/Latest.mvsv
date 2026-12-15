@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6266
+# Count : 6268
 # Symbol : SZ.159937
 # SecuCode : 159937
 # USC : 159937
@@ -6281,3 +6281,5 @@
 1797231480|20261214|145800|7.558|||7.558|0|0|0.099|1.33|7.558
 1797231540|20261214|145900|7.558|||7.558|0|0|0.099|1.33|7.558
 1797231600|20261214|150000|7.558|||7.556|168300|1271674.8|0.097|1.30|7.558
+1797298200|20261215|093000||||7.484|40100|300108.4|-0.072|-0.95|
+1797298260|20261215|093100|7.484|||7.495|311600|2334448|-0.061|-0.81|7.484
