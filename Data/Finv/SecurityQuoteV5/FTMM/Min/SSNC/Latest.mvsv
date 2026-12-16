@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9570
+# Count : 9572
 # Symbol : US.SSNC
 # SecuCode : SSNC
 # USC : SSNC
@@ -9585,3 +9585,5 @@
 1797368280|20261216|045800|73.785|||73.76|20391|1504257.581|-1.26|-1.68|73.785
 1797368340|20261216|045900|73.76|||73.87|116849|8634749.84|-1.15|-1.53|73.76
 1797368400|20261216|050000|73.87|||73.82|360578|26619326.679|-1.2|-1.60|73.87
+1797431460|20261216|223100||||73.49|7910|578973.639|-0.33|-0.45|
+1797431520|20261216|223200|73.49|||73.49|308|22574.686|-0.33|-0.45|73.49
