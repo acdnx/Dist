@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6507
+# Count : 6509
 # Symbol : SZ.159222
 # SecuCode : 159222
 # USC : 159222
@@ -6522,3 +6522,5 @@
 1797317880|20261215|145800|1.217|||1.217|0|0|-0.002|-0.16|1.217
 1797317940|20261215|145900|1.217|||1.217|0|0|-0.002|-0.16|1.217
 1797318000|20261215|150000|1.217|||1.216|201500|245024|-0.003|-0.25|1.217
+1797384600|20261216|093000||||1.215|34300|41674.5|-0.001|-0.08|
+1797384660|20261216|093100|1.215|||1.212|200900|243732.8|-0.004|-0.33|1.215
