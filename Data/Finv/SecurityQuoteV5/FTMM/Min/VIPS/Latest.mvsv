@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9570
+# Count : 9572
 # Symbol : US.VIPS
 # SecuCode : VIPS
 # USC : VIPS
@@ -9585,3 +9585,5 @@
 1797368280|20261216|045800|11.915|||11.905|84348|1004568.124|-0.425|-3.45|11.915
 1797368340|20261216|045900|11.905|||11.9|122940|1464071.027|-0.43|-3.49|11.905
 1797368400|20261216|050000|11.9|||11.94|599274|7146914.322|-0.39|-3.16|11.9
+1797431460|20261216|223100||||11.86|26964|320039.872|-0.08|-0.67|
+1797431520|20261216|223200|11.86|||11.925|10283|122239.568|-0.015|-0.13|11.86
