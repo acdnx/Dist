@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9570
+# Count : 9572
 # Symbol : US.TEAM
 # SecuCode : TEAM
 # USC : TEAM
@@ -9585,3 +9585,5 @@
 1797368280|20261216|045800|123.5|||123.6|45960|5678929.121|-0.52|-0.42|123.5
 1797368340|20261216|045900|123.6|||123.59|65622|8108609.684|-0.53|-0.43|123.6
 1797368400|20261216|050000|123.59|||123.56|454272|56129734.975|-0.56|-0.45|123.59
+1797431460|20261216|223100||||124.91|33471|4161238.725|1.35|1.09|
+1797431520|20261216|223200|124.91|||124.5|3985|497247.365|0.94|0.76|124.91
