@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 28258
+# Count : 28261
 # Symbol : HK.GDRNEXT
 # SecuCode : GDRNext
 # USC : GDRNext
@@ -28273,3 +28273,6 @@
 1797533700|20261218|025500|795.45|||795.45|0|0|0|0.00|795.45
 1797533760|20261218|025600|795.45|||795.45|0|0|0|0.00|795.45
 1797533820|20261218|025700|795.45|||795.45|0|0|0|0.00|795.45
+1797533880|20261218|025800|795.45|||795.45|0|0|0|0.00|795.45
+1797533940|20261218|025900|795.45|||795.45|0|0|0|0.00|795.45
+1797534000|20261218|030000|795.45|||795.45|0|0|0|0.00|795.45
