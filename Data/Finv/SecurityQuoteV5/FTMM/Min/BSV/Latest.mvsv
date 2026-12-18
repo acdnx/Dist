@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9960
+# Count : 9962
 # Symbol : US.BSV
 # SecuCode : BSV
 # USC : BSV
@@ -9975,3 +9975,5 @@
 1797541080|20261218|045800|76.3544|||76.355|90596|6917401.66|-0.455|-0.59|76.3544
 1797541140|20261218|045900|76.355|||76.355|19674|1502257.988|-0.455|-0.59|76.355
 1797541200|20261218|050000|76.355|||76.36|57286|4374178.426|-0.45|-0.59|76.355
+1797604260|20261218|223100||||76.39|88362|6749778.998|0.03|0.04|
+1797604320|20261218|223200|76.39|||76.38|1764|134765.99|0.02|0.03|76.39
