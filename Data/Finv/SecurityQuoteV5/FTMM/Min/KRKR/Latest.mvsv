@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9960
+# Count : 9962
 # Symbol : US.KRKR
 # SecuCode : KRKR
 # USC : KRKR
@@ -9975,3 +9975,5 @@
 1797541080|20261218|045800|2.31|||2.31|0|0|-0.2799|-10.81|2.31
 1797541140|20261218|045900|2.31|||2.31|47|107.99|-0.2799|-10.81|2.31
 1797541200|20261218|050000|2.31|||2.3854|192|448.78|-0.2045|-7.90|2.31
+1797604260|20261218|223100||||2.3854|1|1.507|0|0.00|
+1797604320|20261218|223200|2.3854|||2.3854|38|87.402|0|0.00|2.3854
