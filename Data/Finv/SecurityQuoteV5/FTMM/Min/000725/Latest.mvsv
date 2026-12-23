@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6266
+# Count : 6268
 # Symbol : SZ.000725
 # SecuCode : 000725
 # USC : 000725
@@ -6281,3 +6281,5 @@
 1797922680|20261222|145800|4.3|||4.3|73900|317558|-0.07|-1.60|4.3
 1797922740|20261222|145900|4.3|||4.3|0|0|-0.07|-1.60|4.3
 1797922800|20261222|150000|4.3|||4.29|7730298|33162978.42|-0.08|-1.83|4.3
+1797989400|20261223|093000||||4.29|930300|3990987|0|0.00|
+1797989460|20261223|093100|4.29|||4.27|7603400|32563184|-0.02|-0.47|4.29
