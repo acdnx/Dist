@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9960
+# Count : 9962
 # Symbol : US.IBKR
 # SecuCode : IBKR
 # USC : IBKR
@@ -9975,3 +9975,5 @@
 1798059480|20261224|045800|82.15|||82.145|40025|3288516.662|0.145|0.18|82.15
 1798059540|20261224|045900|82.145|||82.18|55187|4533798.791|0.18|0.22|82.145
 1798059600|20261224|050000|82.18|||82.13|600688|49334516.098|0.13|0.16|82.18
+1798122660|20261224|223100||||82.51|52919|4371550.764|0.38|0.46|
+1798122720|20261224|223200|82.51|||81.935|24212|1986618.055|-0.195|-0.24|82.51
