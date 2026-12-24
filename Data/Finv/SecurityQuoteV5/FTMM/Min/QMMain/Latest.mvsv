@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 36418
+# Count : 36421
 # Symbol : US.QMMAIN
 # SecuCode : QMMain
 # USC : QMMain
@@ -36433,3 +36433,6 @@
 1798137600|20261225|024000|80.675|||80.65|2|0|-0.5|-0.62|80.675
 1798137660|20261225|024100|80.65|||80.65|0|0|-0.5|-0.62|80.65
 1798137720|20261225|024200|80.65|||80.6|2|0|-0.55|-0.68|80.65
+1798137780|20261225|024300|80.6|||80.625|1|0|-0.525|-0.65|80.6
+1798137840|20261225|024400|80.625|||80.625|0|0|-0.525|-0.65|80.625
+1798137900|20261225|024500|80.625|||80.625|0|0|-0.525|-0.65|80.625
