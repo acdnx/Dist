@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 37772
+# Count : 37774
 # Symbol : FX.CNYJPY
 # SecuCode : CNYJPY
 # USC : CNYJPY
@@ -37787,3 +37787,5 @@
 1798235700|20261226|055500|24.213|||24.213|0|0|-0.017|-0.07|24.213
 1798235760|20261226|055600|24.213|||24.213|0|0|-0.017|-0.07|24.213
 1798235820|20261226|055700|24.213|||24.213|0|0|-0.017|-0.07|24.213
+1798235880|20261226|055800|24.213|||24.213|0|0|-0.017|-0.07|24.213
+1798235940|20261226|055900|24.213|||24.213|0|0|-0.017|-0.07|24.213
