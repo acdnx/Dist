@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 37772
+# Count : 37774
 # Symbol : FX.CNYHKD
 # SecuCode : CNYHKD
 # USC : CNYHKD
@@ -37787,3 +37787,5 @@
 1798235700|20261226|055500|1.1724|||1.1724|0|0|-0.0004|-0.03|1.1724
 1798235760|20261226|055600|1.1724|||1.1727|0|0|-0.0001|-0.01|1.1724
 1798235820|20261226|055700|1.1727|||1.1728|0|0|0|0.00|1.1727
+1798235880|20261226|055800|1.1728|||1.1728|0|0|0|0.00|1.1728
+1798235940|20261226|055900|1.1728|||1.1724|0|0|-0.0004|-0.03|1.1728
