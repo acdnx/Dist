@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 37772
+# Count : 37774
 # Symbol : FX.CNYRUB
 # SecuCode : CNYRUB
 # USC : CNYRUB
@@ -37787,3 +37787,5 @@
 1798235700|20261226|055500|12.2521|||12.2521|0|0|-0.0173|-0.14|12.2521
 1798235760|20261226|055600|12.2521|||12.2521|0|0|-0.0173|-0.14|12.2521
 1798235820|20261226|055700|12.2521|||12.2521|0|0|-0.0173|-0.14|12.2521
+1798235880|20261226|055800|12.2521|||12.2521|0|0|-0.0173|-0.14|12.2521
+1798235940|20261226|055900|12.2521|||12.2481|0|0|-0.0213|-0.17|12.2521
