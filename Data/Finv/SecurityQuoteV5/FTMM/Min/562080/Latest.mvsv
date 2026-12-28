@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6025
+# Count : 6028
 # Symbol : SH.562080
 # SecuCode : 562080
 # USC : 562080
@@ -6040,3 +6040,6 @@
 1798181880|20261225|145800|0.626|||0.626|0|0|0.001|0.16|0.626
 1798181940|20261225|145900|0.626|||0.626|0|0|0.001|0.16|0.626
 1798182000|20261225|150000|0.626|||0.626|0|0|0.001|0.16|0.626
+1798421400|20261228|093000||||0.626|0|0|0|0.00|
+1798421460|20261228|093100|0.626|||0.625|5600|3499|-0.001|-0.16|0.626
+1798421520|20261228|093200|0.625|||0.627|710200|445301|0.001|0.16|0.625
