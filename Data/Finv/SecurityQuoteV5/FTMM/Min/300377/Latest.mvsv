@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 6675
+# Count : 6678
 # Symbol : SZ.300377
 # SecuCode : 300377
 # USC : 300377
@@ -6690,3 +6690,6 @@
 1798183680|20261225|152800|12.81|||12.81|0|0|0|0.00|12.81
 1798183740|20261225|152900|12.81|||12.81|0|0|0|0.00|12.81
 1798183800|20261225|153000|12.81|||12.81|0|0|0|0.00|12.81
+1798421400|20261228|093000||||12.7|145400|1846580|-0.11|-0.86|
+1798421460|20261228|093100|12.7|||12.58|1111900|14020298|-0.23|-1.80|12.7
+1798421520|20261228|093200|12.58|||12.66|1026400|12877453|-0.15|-1.17|12.58
