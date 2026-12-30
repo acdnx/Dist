@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9390
+# Count : 9392
 # Symbol : US.GLL
 # SecuCode : GLL
 # USC : GLL
@@ -9405,3 +9405,5 @@
 1798577880|20261230|045800|33.695|||33.695|649|21867.757|0.945|2.89|33.695
 1798577940|20261230|045900|33.695|||33.72|5287|178240.892|0.97|2.96|33.695
 1798578000|20261230|050000|33.72|||33.71|12571|423845.878|0.96|2.93|33.72
+1798641060|20261230|223100||||33.77|6446|217440.307|0.06|0.18|
+1798641120|20261230|223200|33.77|||33.76|12544|422884.051|0.05|0.15|33.77
