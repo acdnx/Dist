@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9390
+# Count : 9392
 # Symbol : US.MEME
 # SecuCode : MEME
 # USC : MEME
@@ -9405,3 +9405,5 @@
 1798577880|20261230|045800|5.335|||5.335|65|347.425|-0.1|-1.84|5.335
 1798577940|20261230|045900|5.335|||5.335|0|0|-0.1|-1.84|5.335
 1798578000|20261230|050000|5.335|||5.36|3775|20213.54|-0.075|-1.38|5.335
+1798641060|20261230|223100||||5.37|102|549.707|0.01|0.19|
+1798641120|20261230|223200|5.37|||5.37|0|0|0.01|0.19|5.37
