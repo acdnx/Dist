@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 8397
+# Count : 8400
 # Symbol : HK.CNCMAIN
 # SecuCode : CNCMain
 # USC : CNCMain
@@ -8412,3 +8412,6 @@
 1798617300|20261230|155500|22.37|||22.37|0|0|0.33|1.50|22.37
 1798617360|20261230|155600|22.37|||22.37|0|0|0.33|1.50|22.37
 1798617420|20261230|155700|22.37|||22.37|0|0|0.33|1.50|22.37
+1798617480|20261230|155800|22.37|||22.37|0|0|0.33|1.50|22.37
+1798617540|20261230|155900|22.37|||22.37|0|0|0.33|1.50|22.37
+1798617600|20261230|160000|22.37|||22.37|0|0|0.33|1.50|22.37
