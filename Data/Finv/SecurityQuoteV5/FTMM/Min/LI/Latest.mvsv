@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9390
+# Count : 9392
 # Symbol : US.LI
 # SecuCode : LI
 # USC : LI
@@ -9405,3 +9405,5 @@
 1798577880|20261230|045800|12.08|||12.09|39521|477476.018|0.06|0.50|12.08
 1798577940|20261230|045900|12.09|||12.085|36909|446063.616|0.055|0.46|12.09
 1798578000|20261230|050000|12.085|||12.09|206023|2490606.183|0.06|0.50|12.085
+1798641060|20261230|223100||||12.34|85539|1055848.719|0.25|2.07|
+1798641120|20261230|223200|12.34|||12.33|39508|487814.573|0.24|1.99|12.34
