@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9390
+# Count : 9391
 # Symbol : US.BND
 # SecuCode : BND
 # USC : BND
@@ -9405,3 +9405,4 @@
 1798577880|20261230|045800|70.645|||70.645|15899|1123211.768|-0.085|-0.12|70.645
 1798577940|20261230|045900|70.645|||70.645|20527|1450222.374|-0.085|-0.12|70.645
 1798578000|20261230|050000|70.645|||70.66|212897|15042847.057|-0.07|-0.10|70.645
+1798641060|20261230|223100||||70.62|318200|22467637.334|-0.04|-0.06|
