@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9390
+# Count : 9391
 # Symbol : US.GOOG
 # SecuCode : GOOG
 # USC : GOOG
@@ -9405,3 +9405,4 @@
 1798664280|20261231|045800|278.266|||278.335|143781|40022720.176|-3.415|-1.21|278.266
 1798664340|20261231|045900|278.335|||278.21|296309|82466818.955|-3.54|-1.26|278.335
 1798664400|20261231|050000|278.21|||278.39|3113662|866924997.499|-3.36|-1.19|278.21
+1798727460|20261231|223100||||277.51|326435|90537027.493|-0.88|-0.32|
