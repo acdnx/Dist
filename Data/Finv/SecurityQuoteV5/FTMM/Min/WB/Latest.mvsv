@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9390
+# Count : 9392
 # Symbol : US.WB
 # SecuCode : WB
 # USC : WB
@@ -9405,3 +9405,5 @@
 1798664280|20261231|045800|4.975|||4.975|12993|64623.764|-0.045|-0.90|4.975
 1798664340|20261231|045900|4.975|||4.975|12902|64168.69|-0.045|-0.90|4.975
 1798664400|20261231|050000|4.975|||4.98|108092|538109.431|-0.04|-0.80|4.975
+1798727460|20261231|223100||||5.03|35308|176515.206|0.05|1.00|
+1798727520|20261231|223200|5.03|||5.02|2970|14909.4|0.04|0.80|5.03
