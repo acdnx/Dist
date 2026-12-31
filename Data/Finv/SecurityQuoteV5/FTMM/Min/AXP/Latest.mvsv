@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9390
+# Count : 9392
 # Symbol : US.AXP
 # SecuCode : AXP
 # USC : AXP
@@ -9405,3 +9405,5 @@
 1798664280|20261231|045800|301.59|||301.34|15768|4753278.497|-4.52|-1.48|301.59
 1798664340|20261231|045900|301.34|||301.15|36088|10873681.553|-4.71|-1.54|301.34
 1798664400|20261231|050000|301.15|||301.47|477738|144024104.328|-4.39|-1.44|301.15
+1798727460|20261231|223100||||300.75|20936|6286087.649|-0.72|-0.24|
+1798727520|20261231|223200|300.75|||300.31|1786|536988.575|-1.16|-0.38|300.75
