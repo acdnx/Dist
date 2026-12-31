@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 9390
+# Count : 9392
 # Symbol : US.ATHM
 # SecuCode : ATHM
 # USC : ATHM
@@ -9405,3 +9405,5 @@
 1798664280|20261231|045800|23.115|||23.115|805|18613.519|-0.155|-0.67|23.115
 1798664340|20261231|045900|23.115|||23.15|4577|105920.971|-0.12|-0.52|23.115
 1798664400|20261231|050000|23.15|||23.15|44860|1038420.385|-0.12|-0.52|23.15
+1798727460|20261231|223100||||23.35|7346|171166.431|0.2|0.86|
+1798727520|20261231|223200|23.35|||23.35|220|5138|0.2|0.86|23.35
