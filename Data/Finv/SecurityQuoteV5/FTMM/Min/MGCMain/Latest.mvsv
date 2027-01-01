@@ -5,7 +5,7 @@
 # FieldName : "Timestamp|Date|Time|Open|High|Low|Close|Volume|Turnover|ChangePrice|ChangeRatio|LastClose"
 # FieldType : "Int|Int|Int|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal|Decimal"
 # TypeKLine : Min
-# Count : 35038
+# Count : 35041
 # Symbol : US.MGCMAIN
 # SecuCode : MGCMain
 # USC : MGCMain
@@ -35053,3 +35053,6 @@
 1798754100|20270101|055500|3590.2|||3590.4|132|0|53.6|1.52|3590.2
 1798754160|20270101|055600|3590.4|||3591|90|0|54.2|1.53|3590.4
 1798754220|20270101|055700|3591|||3589.7|129|0|52.9|1.50|3591
+1798754280|20270101|055800|3589.7|||3589|116|0|52.2|1.48|3589.7
+1798754340|20270101|055900|3589|||3589.3|78|0|52.5|1.48|3589
+1798754400|20270101|060000|3589.3|||3589|156|0|52.2|1.48|3589.3
